@@ -44,14 +44,8 @@
             "height_mobile": 20
           }
         },
-        "fd_product_groups_product_options_paDxei": {
-          "type": "shopify://apps/fd-product-groups/blocks/product-options/c4faf6e2-c14b-4cc5-ad31-cf86b1c483fb",
-          "settings": {
-            "optionSetName": ""
-          }
-        },
         "fd_product_groups_product_group_zwW9bm": {
-          "type": "shopify://apps/fd-product-groups/blocks/product-group/c4faf6e2-c14b-4cc5-ad31-cf86b1c483fb",
+          "type": "shopify://apps/fd-combined-listings/blocks/product-group/c4faf6e2-c14b-4cc5-ad31-cf86b1c483fb",
           "settings": {}
         },
         "variant_selection": {
@@ -97,7 +91,7 @@
             "title": "",
             "icon": "none",
             "header_image_width": 25,
-            "text": "<p>{{ product.description }}</p>",
+            "text": "{{ product.description }}",
             "page": "",
             "image_width": 555,
             "liquid": "",
@@ -114,7 +108,7 @@
             "title": "",
             "icon": "none",
             "header_image_width": 25,
-            "text": "<p>Due to all works being made to order, we do not accept returns, only exchanges. &nbsp;Turnaround time for the artwork is currently &nbsp;2 - 3 weeks. Shipping costs are calculated at checkout.&nbsp;&nbsp;EU & US Duties included in the price.&nbsp;&nbsp;</p><p>Free UK, EU & US shipping on all artworks.&nbsp;</p><p></p><p></p>",
+            "text": "<p>Due to all works being made to order, we do not accept returns, only exchanges. &nbsp;Turnaround time for the artwork is currently &nbsp;2 - 3 weeks. Shipping costs are calculated at checkout.&nbsp;&nbsp;EU & US Duties included in the price.&nbsp;&nbsp;<strong>All orders will be shipped before Christmas.&nbsp;</strong></p><p>Free UK, EU & US shipping on all artworks.&nbsp;</p><p></p><p></p>",
             "page": "",
             "image_width": 555,
             "liquid": "",
@@ -157,7 +151,6 @@
         "c7259cb9-7235-4028-b6df-3a68077fed80",
         "price",
         "e9431daf-3b99-40f6-89ff-dab164cda2ff",
-        "fd_product_groups_product_options_paDxei",
         "fd_product_groups_product_group_zwW9bm",
         "variant_selection",
         "buy_button",
@@ -339,6 +332,8 @@
       "disabled": true,
       "settings": {
         "collections": [],
+        "tab_row": false,
+        "show_favourites_tab": false,
         "custom_image_ratio": 100,
         "show_in_circle": false,
         "fill_images": true,

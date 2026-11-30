@@ -45,7 +45,7 @@
           }
         },
         "fd_product_groups_product_group_MaP4md": {
-          "type": "shopify://apps/fd-product-groups/blocks/product-group/c4faf6e2-c14b-4cc5-ad31-cf86b1c483fb",
+          "type": "shopify://apps/fd-combined-listings/blocks/product-group/c4faf6e2-c14b-4cc5-ad31-cf86b1c483fb",
           "settings": {}
         },
         "variant_selection": {
@@ -101,7 +101,7 @@
             "title": "",
             "icon": "none",
             "header_image_width": 25,
-            "text": "<p>Due to all works being made to order, we do not accept returns, only exchanges. Turnaround time for the artwork is currently &nbsp;2 - 3 weeks. Shipping costs are calculated at checkout. EU & US Duties included in the price.&nbsp;</p><p>Free UK, EU & US shipping on all artworks.&nbsp;</p><p></p>",
+            "text": "<p>Due to all works being made to order, we do not accept returns, only exchanges. Turnaround time for the artwork is currently &nbsp;2 - 3 weeks. Shipping costs are calculated at checkout. EU & US Duties included in the price.&nbsp;<strong>All orders will be shipped before Christmas.&nbsp;</strong></p><p>Free UK, EU & US shipping on all artworks.&nbsp;</p><p></p>",
             "page": "",
             "image_width": 555,
             "liquid": "",
@@ -322,6 +322,8 @@
       "disabled": true,
       "settings": {
         "collections": [],
+        "tab_row": false,
+        "show_favourites_tab": false,
         "custom_image_ratio": 100,
         "show_in_circle": false,
         "fill_images": true,
