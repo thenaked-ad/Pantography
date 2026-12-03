@@ -16,6 +16,7 @@
       "blocks": {
         "text_iTYUyp": {
           "type": "text",
+          "disabled": true,
           "settings": {
             "text": "15% OFF - USE CODE 'BLACKFRIDAY15'&nbsp;"
           }
