@@ -14,9 +14,14 @@
     "announcement": {
       "type": "announcement-bar",
       "blocks": {
+        "text_WKiinx": {
+          "type": "text",
+          "settings": {
+            "text": "ALL ORDERS WILL BE DISPATCHED BEFORE CHRISTMAS&nbsp;"
+          }
+        },
         "text_iTYUyp": {
           "type": "text",
-          "disabled": true,
           "settings": {
             "text": "15% OFF - USE CODE 'BLACKFRIDAY15'&nbsp;"
           }
@@ -30,6 +35,7 @@
         }
       },
       "block_order": [
+        "text_WKiinx",
         "text_iTYUyp",
         "text_aE7Akm"
       ],
