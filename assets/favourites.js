@@ -129,7 +129,7 @@
 
   /* --------------------------------------------------- the favourites view */
 
-  const view = { open: false, grid: null, empty: null, hidden: [], active: null };
+  const view = { open: false, grid: null, empty: null, wall: null, hidden: [], active: null };
   const root = (window.Shopify && window.Shopify.routes && window.Shopify.routes.root) || '/';
 
   const fetchCard = async (handle) => {
@@ -145,7 +145,21 @@
     return { handle, card };
   };
 
+  /* "Build your wall" above the grid: the wall builder (sections/wall-builder.liquid)
+     frames these favourites together. Only while there is something to frame. */
+  const showWall = () => {
+    if (view.wall || !view.grid) return;
+    view.wall = document.createElement('p');
+    view.wall.className = 'fav-wall';
+    const link = document.createElement('a');
+    link.href = `${root}collections/a-z?view=wall`;
+    link.textContent = 'Build your wall with these';
+    view.wall.append(link);
+    view.grid.before(view.wall);
+  };
+
   const showEmpty = () => {
+    if (view.wall) { view.wall.remove(); view.wall = null; }
     if (view.empty) return;
     view.empty = document.createElement('p');
     view.empty.className = 'fav-empty';
@@ -185,6 +199,7 @@
     });
     refresh();
     if (!view.grid.children.length) showEmpty();
+    else showWall();
   };
 
   const closeView = () => {
@@ -192,8 +207,10 @@
     view.open = false;
     if (view.grid) view.grid.remove();
     if (view.empty) view.empty.remove();
+    if (view.wall) view.wall.remove();
     view.grid = null;
     view.empty = null;
+    view.wall = null;
     view.hidden.forEach((el) => el.removeAttribute('data-fav-hidden'));
     view.hidden = [];
     const tab = document.querySelector('[data-fav-tab]');
